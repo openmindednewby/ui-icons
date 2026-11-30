@@ -76,3 +76,21 @@ describe('colour inheritance', () => {
     }
   });
 });
+
+const STATUS_MARK_ICONS = ['personAdd', 'flowTree', 'arrowRight', 'webhook', 'dot', 'idCard'] as const;
+
+describe('status-mark icons', () => {
+  it.each(STATUS_MARK_ICONS)('%s, uses only known path commands and closes every subpath', (name) => {
+    const paths = ICON_PATHS[name].paths;
+
+    const bad = paths.filter((p) => !/^M[\d.\s-]/.test(p.d) || !/^[MmLlHhVvCcSsQqTtAaZz0-9.\s-]+$/.test(p.d) || !/[zZ]$/.test(p.d));
+
+    expect(bad).toEqual([]);
+  });
+
+  it('idCard, cuts its face and lines out of the card with the even-odd rule', () => {
+    const rules = ICON_PATHS.idCard.paths.map((p) => p.fillRule);
+
+    expect(rules).toEqual(['evenodd']);
+  });
+});
