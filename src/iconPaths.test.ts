@@ -94,3 +94,25 @@ describe('status-mark icons', () => {
     expect(rules).toEqual(['evenodd']);
   });
 });
+
+const BARE_MARK_ICONS = ['exclamation', 'info'] as const;
+
+describe('bare status-circle marks', () => {
+  const registry: Record<string, { paths: ReadonlyArray<{ d: string }> } | undefined> = ICON_PATHS;
+
+  it.each(BARE_MARK_ICONS)('%s, is registered with closed subpaths of known commands', (name) => {
+    const paths = registry[name]?.paths ?? [];
+
+    const bad = paths.filter((p) => !/^M[\d.\s-]/.test(p.d) || !/^[MmLlHhVvCcSsQqTtAaZz0-9.\s-]+$/.test(p.d) || !/[zZ]$/.test(p.d));
+
+    expect({ count: paths.length, bad }).toEqual({ count: 1, bad: [] });
+  });
+
+  it.each(BARE_MARK_ICONS)('%s, keeps every horizontal edge inside the centre column so no ring is drawn', (name) => {
+    const d = registry[name]?.paths.map((p) => p.d).join('') ?? '';
+
+    const edges = [...d.matchAll(/H([\d.]+)/g)].map((m) => Number(m[1]));
+
+    expect({ hasEdges: edges.length > 0, outside: edges.filter((x) => x < 9 || x > 15) }).toEqual({ hasEdges: true, outside: [] });
+  });
+});
