@@ -124,6 +124,17 @@ const share: IconDefinition = {
 const eyeOff: IconDefinition = { paths: [{ d: 'M12 7c2.76 0 5 2.24 5 5 0 .65-.13 1.26-.36 1.83l2.92 2.92c1.51-1.26 2.7-2.89 3.43-4.75-1.73-4.39-6-7.5-11-7.5-1.4 0-2.74.25-3.98.7l2.16 2.16C10.74 7.13 11.35 7 12 7zM2 4.27l2.28 2.28.46.46C3.08 8.3 1.78 10.02 1 12c1.73 4.39 6 7.5 11 7.5 1.55 0 3.03-.3 4.38-.84l.42.42L19.73 22 21 20.73 3.27 3 2 4.27zM7.53 9.8l1.55 1.55c-.05.21-.08.43-.08.65 0 1.66 1.34 3 3 3 .22 0 .44-.03.65-.08l1.55 1.55c-.67.33-1.41.53-2.2.53-2.76 0-5-2.24-5-5 0-.79.2-1.53.53-2.2zm4.31-.78l3.15 3.15.02-.16c0-1.66-1.34-3-3-3l-.17.01z' }] };
 const dots: IconDefinition = { paths: [{ d: 'M12 4a2 2 0 110 4 2 2 0 010-4zm0 6a2 2 0 110 4 2 2 0 010-4zm0 6a2 2 0 110 4 2 2 0 010-4z' }] };
 
+const personAdd: IconDefinition = { paths: [{ d: 'M15 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm-9-2V7H4v3H1v2h3v3h2v-3h3v-2H6zm9 4c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z' }] };
+const flowTree: IconDefinition = { paths: [{ d: 'M22 11V3h-7v3H9V3H2v8h7V8h2v10h4v3h7v-8h-7v3h-2V8h2v3h7z' }] };
+const arrowRight: IconDefinition = { paths: [{ d: 'M20 12l-7-7v4H4v6h9v4l7-7z' }] };
+const webhook: IconDefinition = { paths: [{ d: 'M10 15h5.88c.27-.31.67-.5 1.12-.5.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5c-.44 0-.84-.19-1.12-.5H11.9c-.46 2.28-2.48 4-4.9 4-2.76 0-5-2.24-5-5 0-2.42 1.72-4.44 4-4.9v2.07c-1.16.41-2 1.53-2 2.83 0 1.65 1.35 3 3 3s3-1.35 3-3v-1zm2.5-11c1.65 0 3 1.35 3 3h2c0-2.76-2.24-5-5-5s-5 2.24-5 5c0 1.43.6 2.71 1.55 3.62l-2.35 3.9c-.68.14-1.2.75-1.2 1.48 0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5c0-.16-.02-.31-.07-.45l3.38-5.63C10.49 9.61 9.5 8.42 9.5 7c0-1.65 1.35-3 3-3zm4.5 9c-.64 0-1.23.2-1.72.54l-3.05-5.07C11.53 8.35 11 7.74 11 7c0-.83.67-1.5 1.5-1.5S14 6.17 14 7c0 .15-.02.29-.06.43l2.19 3.65c.28-.05.57-.08.87-.08 2.76 0 5 2.24 5 5s-2.24 5-5 5c-1.85 0-3.47-1.01-4.33-2.5h2.67c.48.32 1.05.5 1.66.5 1.65 0 3-1.35 3-3s-1.35-3-3-3z' }] };
+const dot: IconDefinition = { paths: [{ d: 'M12 8a4 4 0 110 8 4 4 0 010-8z' }] };
+const idCard: IconDefinition = {
+  paths: [
+    { d: 'M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zM9 8a2 2 0 110 4 2 2 0 010-4zm4 9H5v-1c0-1.33 2.67-2 4-2s4 .67 4 2v1zm6-2h-4v-2h4v2zm0-4h-4V9h4v2z', fillRule: FillRule.EvenOdd },
+  ],
+};
+
 // Icon Registry
 export const ICON_PATHS = {
   menu, home, logout, close, edit, trash, eye, eyeOff, link, refresh, lightning,
@@ -139,6 +150,7 @@ export const ICON_PATHS = {
   search, plus, minus, lock, external, listView, railsView, mood, clock,
   upload, alert,
   chat, ticket, archive, restore, share, dots, externalLink: external,
+  personAdd, flowTree, arrowRight, webhook, dot, idCard,
 } as const;
 
 export type IconName = keyof typeof ICON_PATHS;
