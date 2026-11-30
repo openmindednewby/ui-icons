@@ -135,6 +135,9 @@ const idCard: IconDefinition = {
   ],
 };
 
+const exclamation: IconDefinition = { paths: [{ d: 'M10 3H14V15H10ZM12 17A2 2 0 1 1 12 21A2 2 0 1 1 12 17Z' }] };
+const info: IconDefinition = { paths: [{ d: 'M12 3A2 2 0 1 1 12 7A2 2 0 1 1 12 3ZM10 10H14V21H10Z' }] };
+
 // Icon Registry
 export const ICON_PATHS = {
   menu, home, logout, close, edit, trash, eye, eyeOff, link, refresh, lightning,
@@ -151,6 +154,7 @@ export const ICON_PATHS = {
   upload, alert,
   chat, ticket, archive, restore, share, dots, externalLink: external,
   personAdd, flowTree, arrowRight, webhook, dot, idCard,
+  exclamation, info,
 } as const;
 
 export type IconName = keyof typeof ICON_PATHS;
