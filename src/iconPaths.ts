@@ -12,8 +12,11 @@ interface IconPath {
   fillRule?: FillRule;
 }
 
+import { IconStyle } from './IconStyle';
+
 interface IconDefinition {
   paths: IconPath[];
+  style?: IconStyle;
 }
 
 // Navigation
@@ -137,6 +140,16 @@ const idCard: IconDefinition = {
 
 const exclamation: IconDefinition = { paths: [{ d: 'M10 3H14V15H10ZM12 17A2 2 0 1 1 12 21A2 2 0 1 1 12 17Z' }] };
 const info: IconDefinition = { paths: [{ d: 'M12 3A2 2 0 1 1 12 7A2 2 0 1 1 12 3ZM10 10H14V21H10Z' }] };
+// Line icons (stroked, no fill): checks and status glyphs
+const idCardLine: IconDefinition = { style: IconStyle.Line, paths: [{ d: 'M5 5h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z' }, { d: 'M8.5 8.8a2.2 2.2 0 1 1 0 4.4 2.2 2.2 0 0 1 0-4.4z' }, { d: 'M5.5 16c.6-1.6 1.7-2.4 3-2.4s2.4.8 3 2.4M14 10h4M14 13h3' }] };
+const faceScanLine: IconDefinition = { style: IconStyle.Line, paths: [{ d: 'M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16' }, { d: 'M12 7.5a3 3 0 1 1 0 6 3 3 0 0 1 0-6z' }, { d: 'M7.5 17c1-2 2.6-3 4.5-3s3.5 1 4.5 3' }] };
+const focusRingLine: IconDefinition = { style: IconStyle.Line, paths: [{ d: 'M12 5a7 7 0 1 1 0 14 7 7 0 0 1 0-14z' }, { d: 'M12 9a3 3 0 1 1 0 6 3 3 0 0 1 0-6z' }, { d: 'M12 2v3M12 19v3M2 12h3M19 12h3' }] };
+const homeLine: IconDefinition = { style: IconStyle.Line, paths: [{ d: 'M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z' }] };
+const listSearchLine: IconDefinition = { style: IconStyle.Line, paths: [{ d: 'M4 6h11M4 10h8M4 14h5' }, { d: 'M16 12a3 3 0 1 1 0 6 3 3 0 0 1 0-6z' }, { d: 'm18.2 17.2 2.3 2.3' }] };
+const tickLine: IconDefinition = { style: IconStyle.Line, paths: [{ d: 'm7.5 12.5 3 3 6-6.5' }] };
+const clockLine: IconDefinition = { style: IconStyle.Line, paths: [{ d: 'M12 7v5l3 2' }] };
+const crossLine: IconDefinition = { style: IconStyle.Line, paths: [{ d: 'M8 8l8 8M16 8l-8 8' }] };
+const dashLine: IconDefinition = { style: IconStyle.Line, paths: [{ d: 'M8 12h8' }] };
 
 // Icon Registry
 export const ICON_PATHS = {
@@ -155,6 +168,7 @@ export const ICON_PATHS = {
   chat, ticket, archive, restore, share, dots, externalLink: external,
   personAdd, flowTree, arrowRight, webhook, dot, idCard,
   exclamation, info,
+  idCardLine, faceScanLine, focusRingLine, homeLine, listSearchLine, tickLine, clockLine, crossLine, dashLine,
 } as const;
 
 export type IconName = keyof typeof ICON_PATHS;

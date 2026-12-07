@@ -10,6 +10,7 @@ import React from 'react';
 import { Platform } from 'react-native';
 import Svg, { Path } from 'react-native-svg';
 
+import { iconPaintOf } from './iconPaint';
 import { ICON_PATHS } from './iconPaths';
 import { buildSvgA11yProps } from './svgA11yProps';
 
@@ -37,12 +38,13 @@ export const SvgIcon = ({
   accessibilityHint,
 }: SvgIconProps): React.ReactElement => {
   const iconDef = ICON_PATHS[name];
+  const paint = iconPaintOf(iconDef.style, color);
   const a11yProps = buildSvgA11yProps(Platform.OS, { testID, accessibilityLabel, accessibilityHint });
 
   return (
     <Svg
       {...a11yProps}
-      fill={color}
+      {...paint}
       height={size}
       viewBox={VIEWBOX}
       width={size}
@@ -51,7 +53,7 @@ export const SvgIcon = ({
         <Path
           key={p.d}
           d={p.d}
-          fill={color}
+          {...paint}
           fillRule={p.fillRule}
         />
       ))}
