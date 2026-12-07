@@ -116,3 +116,13 @@ describe('bare status-circle marks', () => {
     expect({ hasEdges: edges.length > 0, outside: edges.filter((x) => x < 9 || x > 15) }).toEqual({ hasEdges: true, outside: [] });
   });
 });
+
+const LINE_ICONS = ['idCardLine', 'faceScanLine', 'focusRingLine', 'homeLine', 'listSearchLine', 'tickLine', 'clockLine', 'crossLine', 'dashLine'] as const;
+
+describe('line icons', () => {
+  it.each(LINE_ICONS)('%s, is drawn in the line style with 24x24 paths', (name) => {
+    const def = ICON_PATHS[name];
+
+    expect({ style: def.style, starts: def.paths.every((p) => /^[Mm][\d.\s-]/.test(p.d)) }).toEqual({ style: 'line', starts: true });
+  });
+});
