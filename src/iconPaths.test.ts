@@ -117,12 +117,28 @@ describe('bare status-circle marks', () => {
   });
 });
 
-const LINE_ICONS = ['idCardLine', 'faceScanLine', 'focusRingLine', 'homeLine', 'listSearchLine', 'tickLine', 'clockLine', 'crossLine', 'dashLine'] as const;
+const LINE_ICONS = ['idCardLine', 'faceScanLine', 'focusRingLine', 'homeLine', 'listSearchLine', 'tickLine', 'clockLine', 'crossLine', 'dashLine', 'gridLine', 'historyLine'] as const;
 
 describe('line icons', () => {
   it.each(LINE_ICONS)('%s, is drawn in the line style with 24x24 paths', (name) => {
     const def = ICON_PATHS[name];
 
     expect({ style: def.style, starts: def.paths.every((p) => /^[Mm][\d.\s-]/.test(p.d)) }).toEqual({ style: 'line', starts: true });
+  });
+});
+
+describe('section line icons', () => {
+  it('historyLine, draws the clock face around the hands', () => {
+    const paths = ICON_PATHS.historyLine.paths.map((p) => p.d);
+
+    expect({ face: paths.some((d) => /a9 9 0 1 1/.test(d)), hands: paths.includes('M12 7v5l3 2') }).toEqual({ face: true, hands: true });
+  });
+
+  it('gridLine, draws four rounded squares', () => {
+    const d = ICON_PATHS.gridLine.paths.map((p) => p.d).join('');
+
+    const squares = d.match(/M/g)?.length ?? 0;
+
+    expect(squares).toBe(4);
   });
 });

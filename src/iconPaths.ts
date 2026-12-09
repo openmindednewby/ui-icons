@@ -150,6 +150,8 @@ const tickLine: IconDefinition = { style: IconStyle.Line, paths: [{ d: 'm7.5 12.
 const clockLine: IconDefinition = { style: IconStyle.Line, paths: [{ d: 'M12 7v5l3 2' }] };
 const crossLine: IconDefinition = { style: IconStyle.Line, paths: [{ d: 'M8 8l8 8M16 8l-8 8' }] };
 const dashLine: IconDefinition = { style: IconStyle.Line, paths: [{ d: 'M8 12h8' }] };
+const gridLine: IconDefinition = { style: IconStyle.Line, paths: [{ d: 'M5.5 4h3A1.5 1.5 0 0 1 10 5.5v3A1.5 1.5 0 0 1 8.5 10h-3A1.5 1.5 0 0 1 4 8.5v-3A1.5 1.5 0 0 1 5.5 4z' }, { d: 'M15.5 4h3A1.5 1.5 0 0 1 20 5.5v3a1.5 1.5 0 0 1-1.5 1.5h-3A1.5 1.5 0 0 1 14 8.5v-3A1.5 1.5 0 0 1 15.5 4z' }, { d: 'M5.5 14h3a1.5 1.5 0 0 1 1.5 1.5v3A1.5 1.5 0 0 1 8.5 20h-3A1.5 1.5 0 0 1 4 18.5v-3A1.5 1.5 0 0 1 5.5 14z' }, { d: 'M15.5 14h3a1.5 1.5 0 0 1 1.5 1.5v3a1.5 1.5 0 0 1-1.5 1.5h-3a1.5 1.5 0 0 1-1.5-1.5v-3a1.5 1.5 0 0 1 1.5-1.5z' }] };
+const historyLine: IconDefinition = { style: IconStyle.Line, paths: [{ d: 'M12 3a9 9 0 1 1 0 18 9 9 0 0 1 0-18z' }, { d: 'M12 7v5l3 2' }] };
 
 // Icon Registry
 export const ICON_PATHS = {
@@ -168,7 +170,7 @@ export const ICON_PATHS = {
   chat, ticket, archive, restore, share, dots, externalLink: external,
   personAdd, flowTree, arrowRight, webhook, dot, idCard,
   exclamation, info,
-  idCardLine, faceScanLine, focusRingLine, homeLine, listSearchLine, tickLine, clockLine, crossLine, dashLine,
+  idCardLine, faceScanLine, focusRingLine, homeLine, listSearchLine, tickLine, clockLine, crossLine, dashLine, gridLine, historyLine,
 } as const;
 
 export type IconName = keyof typeof ICON_PATHS;
