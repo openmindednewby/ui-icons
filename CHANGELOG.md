@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.9.0
+
+- Line icons for event kinds: `swapLine`, `playLine`, `flagLine`, `searchLine`, `noteLine`, `paperclipLine`, `personLine`, `banLine`.
+
 ## 1.3.1
 
 Fix: `SvgIcon` no longer leaks `accessibilityHint` onto the web `<svg>`. react-native-svg renders
