@@ -152,6 +152,14 @@ const crossLine: IconDefinition = { style: IconStyle.Line, paths: [{ d: 'M8 8l8 
 const dashLine: IconDefinition = { style: IconStyle.Line, paths: [{ d: 'M8 12h8' }] };
 const gridLine: IconDefinition = { style: IconStyle.Line, paths: [{ d: 'M5.5 4h3A1.5 1.5 0 0 1 10 5.5v3A1.5 1.5 0 0 1 8.5 10h-3A1.5 1.5 0 0 1 4 8.5v-3A1.5 1.5 0 0 1 5.5 4z' }, { d: 'M15.5 4h3A1.5 1.5 0 0 1 20 5.5v3a1.5 1.5 0 0 1-1.5 1.5h-3A1.5 1.5 0 0 1 14 8.5v-3A1.5 1.5 0 0 1 15.5 4z' }, { d: 'M5.5 14h3a1.5 1.5 0 0 1 1.5 1.5v3A1.5 1.5 0 0 1 8.5 20h-3A1.5 1.5 0 0 1 4 18.5v-3A1.5 1.5 0 0 1 5.5 14z' }, { d: 'M15.5 14h3a1.5 1.5 0 0 1 1.5 1.5v3a1.5 1.5 0 0 1-1.5 1.5h-3a1.5 1.5 0 0 1-1.5-1.5v-3a1.5 1.5 0 0 1 1.5-1.5z' }] };
 const historyLine: IconDefinition = { style: IconStyle.Line, paths: [{ d: 'M12 3a9 9 0 1 1 0 18 9 9 0 0 1 0-18z' }, { d: 'M12 7v5l3 2' }] };
+const swapLine: IconDefinition = { style: IconStyle.Line, paths: [{ d: 'M4.5 7.5H18l-3-3M19.5 16.5H6l3 3' }] };
+const playLine: IconDefinition = { style: IconStyle.Line, paths: [{ d: 'M7.5 4.5l12 7.5-12 7.5z' }] };
+const flagLine: IconDefinition = { style: IconStyle.Line, paths: [{ d: 'M6 21V3M6 4.5h12l-3 4.5 3 4.5H6' }] };
+const searchLine: IconDefinition = { style: IconStyle.Line, paths: [{ d: 'M10.5 4.5a6 6 0 1 1 0 12 6 6 0 0 1 0-12z' }, { d: 'M15 15l5.25 5.25' }] };
+const noteLine: IconDefinition = { style: IconStyle.Line, paths: [{ d: 'M4.5 4.5h15v12h-9l-6 4.5z' }] };
+const paperclipLine: IconDefinition = { style: IconStyle.Line, paths: [{ d: 'M15 6l-7.5 7.5a2.25 2.25 0 0 0 3 3L18 9a4.5 4.5 0 0 0-6-6l-7.5 7.5' }] };
+const personLine: IconDefinition = { style: IconStyle.Line, paths: [{ d: 'M12 3.75a3.75 3.75 0 1 1 0 7.5 3.75 3.75 0 0 1 0-7.5z' }, { d: 'M4.5 21c0-4.5 3.75-6.75 7.5-6.75s7.5 2.25 7.5 6.75' }] };
+const banLine: IconDefinition = { style: IconStyle.Line, paths: [{ d: 'M12 3.75a8.25 8.25 0 1 1 0 16.5 8.25 8.25 0 0 1 0-16.5z' }, { d: 'M6.2 6.2l11.6 11.6' }] };
 
 // Icon Registry
 export const ICON_PATHS = {
@@ -171,6 +179,7 @@ export const ICON_PATHS = {
   personAdd, flowTree, arrowRight, webhook, dot, idCard,
   exclamation, info,
   idCardLine, faceScanLine, focusRingLine, homeLine, listSearchLine, tickLine, clockLine, crossLine, dashLine, gridLine, historyLine,
+  swapLine, playLine, flagLine, searchLine, noteLine, paperclipLine, personLine, banLine,
 } as const;
 
 export type IconName = keyof typeof ICON_PATHS;
