@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.10.0
+
+- `sync`: two arrows in a circle, for an action that updates several things at once.
+
 ## 1.9.0
 
 - Line icons for event kinds: `swapLine`, `playLine`, `flagLine`, `searchLine`, `noteLine`, `paperclipLine`, `personLine`, `banLine`.

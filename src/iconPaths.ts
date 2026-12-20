@@ -31,6 +31,7 @@ const trash: IconDefinition = { paths: [{ d: 'M6 19a2 2 0 002 2h8a2 2 0 002-2V7H
 const eye: IconDefinition = { paths: [{ d: 'M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zm0 12.5a5 5 0 110-10 5 5 0 010 10zm0-8a3 3 0 100 6 3 3 0 000-6z' }] };
 const link: IconDefinition = { paths: [{ d: 'M3.9 12a3.1 3.1 0 013.1-3.1h4V7H7a5 5 0 000 10h4v-1.9H7A3.1 3.1 0 013.9 12zm4.6 1h7v-2h-7v2zM17 7h-4v1.9h4a3.1 3.1 0 010 6.2h-4V17h4a5 5 0 000-10z' }] };
 const refresh: IconDefinition = { paths: [{ d: 'M17.65 6.35A7.96 7.96 0 0012 4a8 8 0 108 8h-2a6 6 0 11-1.76-4.24L14 10h6V4l-2.35 2.35z' }] };
+const sync: IconDefinition = { paths: [{ d: 'M12 4V1L8 5l4 4V6c3.31 0 6 2.69 6 6 0 1.01-.25 1.97-.7 2.8l1.46 1.46C19.54 15.03 20 13.57 20 12c0-4.42-3.58-8-8-8zm0 14c-3.31 0-6-2.69-6-6 0-1.01.25-1.97.7-2.8L5.24 7.74C4.46 8.97 4 10.43 4 12c0 4.42 3.58 8 8 8v3l4-4-4-4v3z' }] };
 const lightning: IconDefinition = { paths: [{ d: 'M13 2L3 14h7v8l10-12h-7V2z' }] };
 
 // Notifications & Media
@@ -163,7 +164,7 @@ const banLine: IconDefinition = { style: IconStyle.Line, paths: [{ d: 'M12 3.75a
 
 // Icon Registry
 export const ICON_PATHS = {
-  menu, home, logout, close, edit, trash, eye, eyeOff, link, refresh, lightning,
+  menu, home, logout, close, edit, trash, eye, eyeOff, link, refresh, sync, lightning,
   bell, play,
   chevronDown, chevronUp, chevronLeft, chevronRight, arrowUp, arrowDown,
   grid, list, cards, compact, diamond, squareFill,
