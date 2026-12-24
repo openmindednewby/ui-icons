@@ -13,6 +13,7 @@ interface IconPath {
 }
 
 import { IconStyle } from './IconStyle';
+import { WORK_LINE_ICONS } from './workLineIcons';
 
 interface IconDefinition {
   paths: IconPath[];
@@ -181,6 +182,7 @@ export const ICON_PATHS = {
   exclamation, info,
   idCardLine, faceScanLine, focusRingLine, homeLine, listSearchLine, tickLine, clockLine, crossLine, dashLine, gridLine, historyLine,
   swapLine, playLine, flagLine, searchLine, noteLine, paperclipLine, personLine, banLine,
+  ...WORK_LINE_ICONS,
 } as const;
 
 export type IconName = keyof typeof ICON_PATHS;

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.11.0
+
+- Sixteen line icons on one grid: `clipboardLine`, `storeLine`, `mapPinLine`, `boxLine`, `plugLine`, `shieldCheckLine`, `priceTagLine`, `duplicateLine`, `receiptLine`, `pauseLine`, `arrowRightLine`, `envelopeLine`, `pencilLine`, `basketLine`, a larger tick `tickLargeLine` and a clock with its circle `clockCircleLine`.
+- `SvgIcon`: opt-in `lineWidth`, the stroke of a line icon. Omitted, it stays 1.8. Existing icons are unchanged.
+
 ## 1.10.0
 
 - `sync`: two arrows in a circle, for an action that updates several things at once.
