@@ -25,6 +25,8 @@ export interface SvgIconProps {
   name: IconName;
   size?: number;
   color?: string;
+  /** Stroke width of a line icon on the 24 px grid; omitted, 1.8. Fill icons ignore it. */
+  lineWidth?: number;
   testID?: string;
   accessibilityLabel?: string;
   accessibilityHint?: string;
@@ -34,13 +36,14 @@ export const SvgIcon = ({
   name,
   size = DEFAULT_SIZE,
   color = DEFAULT_COLOR,
+  lineWidth,
   testID,
   accessibilityLabel,
   accessibilityHint,
 }: SvgIconProps): React.ReactElement | null => {
   const iconDef = resolveIconDef(ICON_PATHS, name, warnInDev);
   if (iconDef === undefined) return null;
-  const paint = iconPaintOf(iconDef.style, color);
+  const paint = iconPaintOf(iconDef.style, color, lineWidth);
   const a11yProps = buildSvgA11yProps(Platform.OS, { testID, accessibilityLabel, accessibilityHint });
 
   return (
